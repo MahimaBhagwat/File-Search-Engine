@@ -1,0 +1,13 @@
+data/
+# Compiled executables
+*.exe
+*.out
+*.o
+
+# VS Code settings
+.vscode/
+
+# Build artifacts
+*.obj
+*.ilk
+*.pdb
